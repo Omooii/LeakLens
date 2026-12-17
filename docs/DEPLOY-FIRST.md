@@ -310,3 +310,26 @@ graph, reporter 5 reported items).
 - Judge install link: PENDING console Sharing enablement by
   account owner / browser agent with Tatang approval. Do NOT
   submit Devpost until link copied + tested.
+- Sharing enabled 17 Dec 2026 11:51 WIB (reported): Distribution
+  "Sharing with anyone", company Tatang Agus Rudiansyah, support
+  GitHub issues, privacy README anchor, personal data No, Jira
+  install + Confluence connect. BUT the installation link reported
+  that round carried a sequential placeholder-like signature
+  (alphabet/digit runs), and fetching it returned only the generic
+  Developer console SPA shell (HTTP 200, 271 bytes, no app name).
+  Link NOT published to README/Devpost. Needs re-copy of the real
+  installation link from the console Distribution page, then verify
+  + publish.
+
+## Judge installation link verified + published (17 Dec 2026 11:52 WIB)
+- Sharing re-copied from the developer console Distribution page and
+  opened verified: install page headed **LeakLens**, By Abi Tatang,
+  For Jira Confluence, Get app button, permissions listed. (This
+  supersedes the earlier placeholder-like signature that was withheld.)
+- Exact judge installation link:
+  https://developer.atlassian.com/console/install/e18fb0a9-0dce-40a2-835e-dabb46f8552e?signature=AYABeDh0j9MSyoDQgHvgrAs8F%2FAAAAADAAdhd3Mta21zAEthcm46YXdzOmttczp1cy13ZXN0LTI6NzA5NTg3ODM1MjQzOmtleS83MDVlZDY3MC1mNTdjLTQxYjUtOWY5Yi1lM2YyZGNjMTQ2ZTcAuAECAQB4CxqLTo9l4lqXuFjNim1xJM%2Bp%2F3TVP9xHS2BrU5DRRucBZKtG%2FCJK8trXBYcpyvcONgAAAH4wfAYJKoZIhvcNAQcGoG8wbQIBADBoBgkqhkiG9w0BBwEwHgYJYIZIAWUDBAEuMBEEDOQe89SFd2J4OYdrcwIBEIA7zBpL52Vpt%2FY%2FOp%2BQ0jBvNtoY0iBHvJ5raCR5jJQCcC1h%2BrnzSUAJe88luadOhrBiXrdL2XszK%2FapRGEAB2F3cy1rbXMAS2Fybjphd3M6a21zOmV1LXdlc3QtMTo3MDk1ODc4MzUyNDM6a2V5LzQ2MzBjZTZiLTAwYzMtNGRlMi04NzdiLTYyN2UyMDYwZTVjYwC4AQICAHi9bVMAkme4qVQX1fQHo6ePw3H40A7cGfz7yrmSfBWMXgEwWCVaDMiTzA4BTExzP2dCAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMIEn61o6hGU6b%2BV72AgEQgDugyetk9vv0Kcp6jPD%2FzlzmpjVPg6iis1VjA5l0hFIdn89hpfJYeWMucOiWDkkVScj%2FXazOSrCSl4OZqQAHYXdzLWttcwBLYXJuOmF3czprbXM6dXMtZWFzdC0xOjcwOTU4NzgzNTI0MzprZXkvNmMxMjBiYTAtNGNkNS00OTg1LWI4MmUtNDBhMDQ5NTJjYzU3ALgBAgIAeDYASx0XCjkny4iLV6vz%2BKtEGSGT6kdt0QRpkn6D%2FlVEAdZELzKlCuPUzaHU5Jy2UXcAAAB%2BMHwGCSqGSIb3DQEHBqBvMG0CAQAwaAYJKoZIhvcNAQcBMB4GCWCGSAFlAwQBLjARBAwdMg1rTragh0IIM3YCARCAOyCIAwIBhMoDajV2bX%2Bejqvxwa5JxHRqzX5nenwMsrkB48nTmZ3k0V0YQe44JtGxHN6zRxUx7ahbyK%2FzAgAAAAAMAAAQAAAAAAAAAAAAAAAAAH6uLw8Nc6dxyJvytzQ5jez%2F%2F%2F%2F%2FAAAAAQAAAAAAAAAAAAAAAQAAADIHoc7L5FqmhkStICKFKn6Mc6MxLIEDeosfMwSOloEksBh789DxCs5h9BkFhiE1EF399LuNCQe47xKx%2BT3rC9R27NE%3D&product=jira&product=confluence
+- Published in README Install section + this log + QA doc + submit
+  pack, pushed to https://github.com/Omooii/LeakLens.
+- Remaining checklist: Rovo provisioning/agent visibility test;
+  Devpost submit 22 Dec 2026 (deadline 23 Dec 03:00 WIB); revoke API
+  token `forge-leaklens` after submit.
