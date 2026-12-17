@@ -274,3 +274,12 @@ mention in docs, fake ghp_1234 demo labelled fake). About/topics:
 no update-repository tool in connector catalog — Tatang sets manually
 if wanted. Graph re-tap proof done 11:15 WIB (UI: issue confirmed in
 graph, reporter 5 reported items).
+
+## Demo video public (17 Dec 2026 11:42 WIB)
+- Tatang uploaded demo to YouTube: https://youtu.be/JU469TMwWlI
+  Title "LeakLens — Who Could See That Leaked Key? | Codegeist 2026 Demo",
+  author AbiTatang. Verified public via YouTube oEmbed HTTP 200
+  (title/author match) 17 Dec ~11:43 WIB. Duration 65.5s (<5 min).
+- Recheck item "Video public on YouTube" DONE. Remaining: Rovo
+  provisioning/agent test, production deploy + sharing + judge link,
+  Devpost fields/submit 22 Dec.

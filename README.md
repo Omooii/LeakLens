@@ -84,6 +84,8 @@ Teamwork Graph read scopes.
 
 ## Status
 
-Codegeist 2026 entry. Production deploy, sharing link, demo video and
+Codegeist 2026 entry. Demo video (65s, public):
+https://youtu.be/JU469TMwWlI — "LeakLens — Who Could See That Leaked
+Key? | Codegeist 2026 Demo". Production deploy, sharing link and
 Devpost submission planned 22 Dec 2026 (deadline 23 Dec 2026 03:00 WIB).
 See `docs/DEPLOY-FIRST.md` for the deploy log and recheck checklist.
