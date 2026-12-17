@@ -1,0 +1,114 @@
+# Fresh LeakLens rebuild scaffold (13 Dec 2026 prep).
+# app.id is a placeholder: `forge create`/`forge register` on 16 Dec writes the real id.
+# Do not deploy with the placeholder.
+modules:
+  jira:globalPage:
+    - key: leaklens-page
+      resource: main
+      resolver:
+        function: resolver
+      render: native
+      title: LeakLens
+  rovo:agent:
+    - key: leaklens-guide
+      name: LeakLens Guide
+      description: Helps a team review its own workspace text against a
+        credential-safety checklist and list rotation steps. People decide;
+        findings are reported redacted only.
+      prompt: resource:agent-prompt;prompt.md
+      conversationStarters:
+        - Review this issue against the credential-safety checklist
+        - Who can access this item?
+        - List the rotation steps for this credential
+      actions:
+        - scan-text
+        - blast-radius
+        - remediation-plan
+  action:
+    - key: scan-text
+      name: Scan text for leaked secrets
+      function: scan-text-fn
+      actionVerb: GET
+      description: Scan supplied text for leaked credentials. Returns redacted
+        findings with fingerprints only, never raw secrets.
+      inputs:
+        text:
+          title: Text to scan
+          type: string
+          required: true
+          description: Issue or page text supplied by the user.
+    - key: blast-radius
+      name: Explain blast radius
+      function: blast-radius-fn
+      actionVerb: GET
+      description: Score exposure from people, teams, watchers and visibility.
+      inputs:
+        visibility:
+          title: Visibility
+          type: string
+          required: false
+          description: public, organization, space, project or restricted.
+        peopleCount:
+          title: People who can see it
+          type: integer
+          required: false
+          description: Number of people with access, if known.
+        watchers:
+          title: Watchers
+          type: integer
+          required: false
+          description: Watcher count, if known.
+        teamCount:
+          title: Teams
+          type: integer
+          required: false
+          description: Number of teams with access, if known.
+        ageDays:
+          title: Age in days
+          type: integer
+          required: false
+          description: Days since the secret was posted, if known.
+    - key: remediation-plan
+      name: Build remediation plan
+      function: remediation-fn
+      actionVerb: GET
+      description: Return rotation-first remediation steps for a finding type.
+      inputs:
+        findingType:
+          title: Finding type
+          type: string
+          required: true
+          description: For example github-token or aws-access-key.
+  function:
+    - key: resolver
+      handler: resolvers/index.handler
+    - key: scan-text-fn
+      handler: resolvers/index.scanTextAction
+    - key: blast-radius-fn
+      handler: resolvers/index.blastRadiusAction
+    - key: remediation-fn
+      handler: resolvers/index.remediationAction
+resources:
+  - key: main
+    path: src/frontend/index.jsx
+  - key: agent-prompt
+    path: prompts
+app:
+  id: ari:cloud:ecosystem::app/e18fb0a9-0dce-40a2-835e-dabb46f8552e
+  runtime:
+    name: nodejs24.x
+  compatibility:
+    jira:
+      required: true
+    confluence:
+      required: false
+permissions:
+  scopes:
+    - read:jira-work
+    - read:jira-user
+    - read:confluence-content.all
+    - search:confluence
+    - 'read:graph:issue:jira'
+    - 'read:graph:page:confluence'
+    - 'read:graph:user:atlassian'
+    - 'read:graph:team:atlassian'
