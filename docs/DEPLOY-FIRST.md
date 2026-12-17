@@ -283,3 +283,30 @@ graph, reporter 5 reported items).
 - Recheck item "Video public on YouTube" DONE. Remaining: Rovo
   provisioning/agent test, production deploy + sharing + judge link,
   Devpost fields/submit 22 Dec.
+
+## Production deploy 17 Dec 2026 (~11:45 WIB)
+- npm test 26/26, forge lint clean.
+- `forge deploy -e production --non-interactive` SUCCESS:
+  production version **2.0.0** (major 2; production env numbering
+  starts at 2.0.0, same code as development 2.5.0), Runs on
+  Atlassian eligible. Deploy list: 2026-12-17T04:45Z production
+  major 2 Success.
+- Development install on leaklens-tatang (Jira required +
+  Confluence, v2 Up-to-date) unaffected; production not installed
+  over it, to keep proven dev proof intact.
+- Sharing: NO CLI command. Per Atlassian docs
+  (developer.atlassian.com/platform/forge/distribute-your-apps/),
+  sharing is developer-console only: Distribution > Distribution
+  controls > Edit > select **Sharing** (not Sharing within
+  organization) > fill app details > Save changes > select Jira
+  (and Confluence) > copy installation link.
+  Console URL: https://developer.atlassian.com/console/myapps/e18fb0a9-0dce-40a2-835e-dabb46f8552e/manage/distribution
+  Prepared field values: Company/Department "Tatang Agus
+  Rudiansyah"; Customer support
+  https://github.com/Omooii/LeakLens/issues; Privacy policy
+  https://github.com/Omooii/LeakLens#privacy-by-design; stores
+  personal data: No (no Forge storage; findings masked +
+  fingerprint only, nothing persisted).
+- Judge install link: PENDING console Sharing enablement by
+  account owner / browser agent with Tatang approval. Do NOT
+  submit Devpost until link copied + tested.

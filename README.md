@@ -51,8 +51,10 @@ rather than claimed.
 
 ## Install (judges)
 
-Forge sharing/install link: _added at production deploy before submission
-(22 Dec 2026)._ App ID:
+Production deployed 17 Dec 2026 (v2.0.0, major 2). Forge sharing/
+installation link: _enabled in the developer console Distribution page
+before Devpost submission (22 Dec 2026); link added here once generated._
+App ID:
 `ari:cloud:ecosystem::app/e18fb0a9-0dce-40a2-835e-dabb46f8552e`
 
 Local development:
@@ -86,6 +88,7 @@ Teamwork Graph read scopes.
 
 Codegeist 2026 entry. Demo video (65s, public):
 https://youtu.be/JU469TMwWlI — "LeakLens — Who Could See That Leaked
-Key? | Codegeist 2026 Demo". Production deploy, sharing link and
-Devpost submission planned 22 Dec 2026 (deadline 23 Dec 2026 03:00 WIB).
+Key? | Codegeist 2026 Demo". Production deploy done 17 Dec 2026
+(v2.0.0); sharing link + Devpost submission planned 22 Dec 2026
+(deadline 23 Dec 2026 03:00 WIB).
 See `docs/DEPLOY-FIRST.md` for the deploy log and recheck checklist.
