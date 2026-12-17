@@ -264,3 +264,13 @@ bottom passes.
 
 ## GitHub repo (17 Dec 2026)
 Local git initialized, commit a429f3e, 17 files, secret scan clean (.forge/ ignored, no ATATT pattern staged). Public repo creation via GitHub connector failed 403 "Resource not accessible by integration" — Tatang must create empty public repo Omooii/LeakLens (no README) himself, then Boone pushes snapshot via push-files and sets About/topics if tooling allows.
+
+Update 17 Dec 11:26 WIB: Tatang created empty public repo
+https://github.com/Omooii/LeakLens; snapshot pushed via connector
+push-files, 18 files, GitHub commit
+860c3710683460b0f2f65b6a99755abe1b918c7a, README verified via API.
+Secret re-scan before push clean (.forge/ ignored, only ATATT word
+mention in docs, fake ghp_1234 demo labelled fake). About/topics:
+no update-repository tool in connector catalog — Tatang sets manually
+if wanted. Graph re-tap proof done 11:15 WIB (UI: issue confirmed in
+graph, reporter 5 reported items).
